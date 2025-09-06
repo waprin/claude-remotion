@@ -1,0 +1,47 @@
+{
+  "name": "bill-prin-remotion-project",
+  "version": "1.0.0",
+  "description": "Remotion video project for Bill Prin - AI Engineering YouTube channel",
+  "scripts": {
+    "start": "remotion preview",
+    "build": "remotion render",
+    "upgrade": "remotion upgrade",
+    "render": "remotion render Root TitleCard out/title-card.mp4",
+    "render-all": "npm run render-title && npm run render-code && npm run render-comparison && npm run render-lower-third && npm run render-outro && npm run render-opening",
+    "render-opening": "remotion render Root OpeningSequence out/opening-sequence.mp4",
+    "render-opening-hook": "remotion render Root OpeningHook out/opening-hook.mp4",
+    "render-surprise": "remotion render Root TheSurprise out/the-surprise.mp4",
+    "render-reveal": "remotion render Root TheReveal out/the-reveal.mp4",
+    "render-proof": "remotion render Root TheProof out/the-proof.mp4",
+    "render-title": "remotion render Root TitleCard out/title-card.mp4",
+    "render-code": "remotion render Root CodeTyping out/code-typing.mp4",
+    "render-comparison": "remotion render Root BeforeAfter out/before-after.mp4",
+    "render-lower-third": "remotion render Root LowerThird out/lower-third.mp4",
+    "render-outro": "remotion render Root OutroCard out/outro-card.mp4",
+    "render-claude-session": "remotion render Root ClaudeCodeSession out/claude-session.mp4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bill-prin/remotion-ai-engineering.git"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@remotion/eslint-config": "^4.0.0",
+    "@remotion/bundler": "^4.0.0",
+    "@remotion/renderer": "^4.0.0",
+    "@remotion/studio": "^4.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "@types/web": "^0.0.99",
+    "eslint": "^8.43.0",
+    "prettier": "^2.8.8",
+    "typescript": "^5.1.3"
+  },
+  "packageManager": "npm@8.19.2"
+}
